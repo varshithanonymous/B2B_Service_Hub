@@ -1,0 +1,36 @@
+import Navbar from "./components/Navbar";
+
+export default function HomePage() {
+  return (
+    <div>
+      <Navbar />
+      <section style={{
+        padding: "50px",
+        textAlign: "center"
+      }}>
+        <h1 style={{
+          fontSize: "3rem",
+          fontWeight: "bold",
+          color: "#0047AB",
+          textShadow: "0 0 10px #0047AB, 0 0 20px #F4A261"
+        }}>Welcome to B2B Service Hub</h1>
+        
+        <p style={{
+          fontSize: "1.5rem",
+          marginTop: "20px",
+          lineHeight: "1.8"
+        }}>
+          The ultimate platform to connect companies with service providers. 
+          Streamline your services into projects seamlessly with our innovative tools.
+        </p>
+
+        <div style={{
+          marginTop: "30px",
+          animation: "fadeIn 1s ease-in-out"
+        }}>
+          <button>Explore Services</button>
+        </div>
+      </section>
+    </div>
+  );
+}

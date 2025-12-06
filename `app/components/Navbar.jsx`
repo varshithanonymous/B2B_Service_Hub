@@ -1,0 +1,51 @@
+'use client';
+
+import { useState } from "react";
+
+export default function Navbar() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  return (
+    <nav style={{
+      backgroundColor: "#1a1a2e",
+      padding: "10px 20px",
+      boxShadow: "0 0 10px rgba(0, 71, 171, 0.8)"
+    }}>
+      <div style={{
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center"
+      }}>
+        <h1 style={{
+          color: "#0047AB",
+          fontSize: "1.8rem",
+          textShadow: "0 0 5px #F4A261"
+        }}>B2B Service Hub</h1>
+        <button onClick={() => setIsMenuOpen(!isMenuOpen)} style={{
+          fontSize: "1rem",
+          color: "#F4A261",
+          background: "none",
+          border: "none",
+          cursor: "pointer"
+        }}>
+          ☰
+        </button>
+      </div>
+
+      {isMenuOpen && (
+        <ul style={{
+          listStyle: "none",
+          padding: "20px",
+          marginTop: "10px",
+          backgroundColor: "#0a0a0f",
+          borderRadius: "8px"
+        }}>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about-us">About Us</a></li>
+          <li><a href="/services">Services</a></li>
+          {/* Add other links */}
+        </ul>
+      )}
+    </nav>
+  );
+}

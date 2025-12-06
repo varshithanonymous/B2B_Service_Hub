@@ -1,0 +1,24 @@
+export default function AboutUsPage() {
+  return (
+    <div style={{
+      padding: "50px",
+      textAlign: "center",
+      backgroundColor: "#0a0a0f",
+      color: "white"
+    }}>
+      <h1 style={{
+        fontSize: "3rem",
+        color: "#0047AB",
+        textShadow: "0 0 10px #0047AB, 0 0 20px #F4A261"
+      }}>About Us</h1>
+      <p style={{
+        fontSize: "1.5rem",
+        lineHeight: "1.8",
+        marginTop: "20px"
+      }}>
+        B2B Service Hub is here to revolutionize how companies and service providers collaborate.
+        Our platform fosters seamless project creation and management.
+      </p>
+    </div>
+  );
+}
